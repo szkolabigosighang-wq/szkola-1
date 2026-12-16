@@ -1,15 +1,6 @@
 import SwiftUI
 import Combine
 
-@main
-struct ZegaryApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
-    }
-}
-
 func formatTime(_ interval: TimeInterval, showCentiseconds: Bool = false) -> String {
     let total = max(0, interval)
     let h = Int(total) / 3600
